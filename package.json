@@ -126,7 +126,7 @@
   },
   "homepage": "https://github.com/raphaeltorquat0/map-3d-deck#readme",
   "publishConfig": {
-    "registry": "https://registry.npmjs.org",
+    "registry": "https://npm.pkg.github.com",
     "access": "public"
   },
   "engines": {
